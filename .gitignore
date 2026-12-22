@@ -1,0 +1,6 @@
+artifacts/
+__pycache__/
+*.egg-info/
+.env
+data/*/*
+!data/*/.gitkeep
